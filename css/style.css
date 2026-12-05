@@ -1,0 +1,181 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Amiri", serif;
+  background-color: #080f1f;
+  color: #fff;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  height: 100vh;
+}
+.dashboard .sidebar {
+  background-color: #101a30;
+  padding: 25px 18px;
+  display: grid;
+  grid-template-rows: 70px 1fr 75px;
+}
+.dashboard .sidebar h2 {
+  color: #3b82f6;
+  font-size: 23px;
+}
+.dashboard .sidebar nav {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+.dashboard .sidebar nav a {
+  text-decoration: none;
+  color: #aab5ca;
+  padding: 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.dashboard .sidebar nav a:hover, .dashboard .sidebar nav a.active {
+  background-color: #1d3762;
+  color: #fff;
+}
+.dashboard .sidebar .profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #27344d;
+  padding-top: 15px;
+}
+.dashboard .sidebar .profile .profile-icon {
+  background-color: #2563eb;
+  padding: 12px;
+  border-radius: 50%;
+}
+.dashboard .sidebar .profile h4 {
+  font-size: 13px;
+}
+.dashboard .sidebar .profile p {
+  color: #8794aa;
+  font-size: 11px;
+  margin-top: 5px;
+}
+.dashboard .main-content {
+  padding: 30px;
+  display: grid;
+  grid-template-rows: 85px 145px 1fr 30px;
+  gap: 25px;
+  min-width: 0;
+}
+.dashboard .main-content .top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dashboard .main-content .top-header h2 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+.dashboard .main-content .top-header p {
+  color: #8794aa;
+  font-size: 13px;
+}
+.dashboard .main-content .top-header button {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.dashboard .main-content .top-header button:hover {
+  background-color: #1d4ed8;
+}
+.dashboard .main-content .statistics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.dashboard .main-content .statistics .stat-card {
+  background-color: #121e35;
+  border: 1px solid #243450;
+  border-radius: 12px;
+  padding: 20px;
+}
+.dashboard .main-content .statistics .stat-card span {
+  color: #9baac1;
+  font-size: 13px;
+}
+.dashboard .main-content .statistics .stat-card h2 {
+  color: #60a5fa;
+  font-size: 27px;
+  margin: 15px 0;
+}
+.dashboard .main-content .statistics .stat-card p {
+  color: #77869f;
+  font-size: 11px;
+}
+.dashboard .main-content .content-section {
+  background-color: #121e35;
+  border: 1px solid #243450;
+  border-radius: 12px;
+  padding: 25px;
+  min-height: 0;
+}
+.dashboard .main-content .content-section .section-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+.dashboard .main-content .content-section .section-header h3 {
+  font-size: 18px;
+}
+.dashboard .main-content .content-section .section-header a {
+  color: #60a5fa;
+  text-decoration: none;
+  font-size: 13px;
+}
+.dashboard .main-content .content-section .product-list {
+  display: grid;
+  gap: 0;
+}
+.dashboard .main-content .content-section .product-list .product-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 0.7fr 0.9fr;
+  align-items: center;
+  padding: 18px 10px;
+  border-bottom: 1px solid #273750;
+  font-size: 13px;
+  color: #d3dbea;
+}
+.dashboard .main-content .content-section .product-list .product-row.product-heading {
+  background-color: #192943;
+  color: #8190a8;
+  font-size: 12px;
+  border-radius: 6px;
+  padding: 15px 10px;
+}
+.dashboard .main-content .content-section .product-list .product-row .available {
+  color: #4ade80;
+  background-color: #123b32;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+.dashboard .main-content .content-section .product-list .product-row .warning {
+  color: #fbbf24;
+  background-color: #493817;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+.dashboard .main-content footer {
+  text-align: center;
+  color: #68778e;
+  font-size: 11px;
+  padding-top: 8px;
+}
+
+/*# sourceMappingURL=style.css.map */
